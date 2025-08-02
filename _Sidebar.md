@@ -1,5 +1,5 @@
 - [Home](Home)
-  - [Tools & Plugins](https://github.com/Terminull-Brigade-ModdingTeam/Terminull-Brigade-ModdingGuide/wiki/Tools-&-Plugins#tool-and-plugin-list)
+  - [Tools & Plugins](https://github.com/Terminull-Brigade-ModdingTeam/Terminull-Brigade-ModdingGuide/wiki/Tools-&-Plugins)
   - [Extracting Game Files](Extracting-game-files)
   - [Creating UE Project](https://github.com/Terminull-Brigade-ModdingTeam/Terminull-Brigade-ModdingGuide/wiki/Creating-Uproject)
   - [Packaging Mods](Packaging-Mods)
