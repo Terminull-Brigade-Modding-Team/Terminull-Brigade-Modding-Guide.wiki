@@ -76,4 +76,3 @@ Join our thriving modding community and connect with fellow creators, get help w
 ---
 
 *From the Terminull Brigade Modding Team*
-<img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/792dc1c3-f080-49b0-8305-ed731835642c" />
