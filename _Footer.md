@@ -1,0 +1,1 @@
+If you want to contribute or need support join the [Terminull Brigade Modding Discord](https://discord.gg/gPmJPW3DrR)
